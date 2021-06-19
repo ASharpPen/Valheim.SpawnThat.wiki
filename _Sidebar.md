@@ -20,6 +20,8 @@
 ### [Console Commands](Console-Commands)
 
 ### [Biome Areas](Biome-Areas)
+- [Spawn chance by area](biome-areas#spawn-chance-by-area)
+- [Spawn area id's](biome-areas#spawn-area-ids)
 
 ### [Mod-specific Configuration]()
 - [MobAILib](MobAILib-Integration)
