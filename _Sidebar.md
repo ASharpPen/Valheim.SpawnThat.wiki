@@ -19,9 +19,9 @@
 ### [Console Commands](Console-Commands)
 
 ### [Mod-specific Configuration]()
-- [MobAILib](#mobailib)
-	- [World Spawners]
-	- [Local Spawners]
+- [MobAILib](MobAILib Integration)
+	- [World Spawners](MobAILib-Integration#World-Spawner-Options)
+	- [Local Spawners](MobAILib-Integration#Local-Spawner-Options)
 - [Epic Loot](#epic-loot)
 	- [World Spawners]
 	- [Local Spawners]
