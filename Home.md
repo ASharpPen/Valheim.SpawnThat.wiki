@@ -45,3 +45,17 @@ Spawn That needs to be installed on all clients (and server) to work.
 From v0.3.0 clients will request the configurations currently loaded by the server, and use those without affecting the clients config files.
 This means you should be able to have server-specific configurations, and the client can have its own setup for singleplayer.
 For this to work, the mod needs to be installed on the server, and have configs set up properly there. When players join with Spawn That v0.3.0, their mod will use the servers configs.
+
+## FAQ
+- I keep getting the warning "Unable to find find prefab"
+	- This happens when Spawn That is trying to retrieve a prefab that it has been told to find, but the prefab has either not been properly loaded by whatever mod was responsible for it, or it is mistyped.
+	- Generally this warning seem to occur with relation to the RRR-series of mods, but there is nothing Spawn That can do about it. The cause is still being investigated by a variety of modders.
+	- If you are only seeing the warning server-side, don't worry unless you have a mod that forces the server to be in charge of spawning. By default, the clients will be in charge of spawning.
+
+- Where do I find the prefab names?
+	- Multiple pages have long lists, you can check out this one [here](https://gist.github.com/Sonata26/e2b85d53e125fb40081b18e2aee6d584), or the [valheim wiki](https://valheim.fandom.com/wiki/Creatures)
+
+- The config files are empty?
+	- All configs but `spawn_that.cfg` and `spawn_that.simple.cfg` are intended empty initially. You need to fill in the sections yourself.
+	- Enable any of the "WriteX" in spawn_that.cfg, and files containing the default values will be created in the plugins folder.
+	- If it just won't work for you for some reason, I have dumped the pre-change files [here](https://gist.github.com/ASharpPen/fa142b8aed0205b4e4c059644c58c2cf) as well.
