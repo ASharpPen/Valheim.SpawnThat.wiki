@@ -1,6 +1,6 @@
 ### [Intro](Home)
 - [Features](Home#features)
-- [How does it work?](Home#how-does-it-work)
+- [How does it work?](Home#how-does-it-all-work)
 - [Client / Server](Home#client--server)
 - [FAQ](#faq)
 
