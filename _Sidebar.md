@@ -4,7 +4,7 @@
 - [Client / Server](#client--server)
 
 ### [Config Types](Config-Types)
-- [General Config]()
+- [General Config](General-Config)
 - [Simple]()
 - [World Spawners]()
 	- [Example]()
