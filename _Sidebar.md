@@ -6,7 +6,7 @@
 ### [Config Types](Config-Types)
 - [General](General-Config)
 - [Simple]()
-- [World Spawners]()
+- [World Spawners](World-Spawners)
 	- [Example]()
 	- [Details]()
 	- [Supplemental]()
