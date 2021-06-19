@@ -60,6 +60,8 @@ RespawnTime = 60
 
 | Setting | Type | Default | Example | Description |
 | --- | --- | --- | --- | --- |
+| PrefabName | string | | Troll | Name of prefab to spawn |
+| Enabled | bool | true | false | Toggle this template on-off. This means the settings of this template will NOT be applied, it is not a way to disable existing mobs |
 | SpawnAtDay | bool | true | false | Enable spawning during day. |
 | SpawnAtNight | bool | true | false | Enable spawning during night. |
 | LevelMin | int | 1 | 3 | Minimum level of spawn |
