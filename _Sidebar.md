@@ -19,6 +19,8 @@
 
 ### [Console Commands](Console-Commands)
 
+### [Biome Areas](Biome-Areas)
+
 ### [Mod-specific Configuration]()
 - [MobAILib](MobAILib-Integration)
 	- [World Spawners](MobAILib-Integration#World-Spawner-Options)
