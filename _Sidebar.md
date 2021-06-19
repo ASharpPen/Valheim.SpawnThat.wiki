@@ -10,11 +10,11 @@
 	- [Example](World-Spawner-Configuration#Example)
 	- [Config Options](World-Spawner-Configuration#Config-Options)
 	- [Supplemental Files](World-Spawner-Configuration#Supplemental)
-- [Local Spawners]()
-	- [Example 1]()
-	- [Example 2]()
-	- [Details]()
-	- [Supplemental]()
+- [Local Spawners](Local-Spawner-Configuration)
+	- [Example 1](Local-Spawner-Configuration#Example)
+	- [Example 2](Local-Spawner-Configuration#Example-2)
+	- [Config Options](Local-Spawner-Configuration#Config-Options)
+	- [Supplemental Files](Local-Spawner-Configuration#supplemental-files)
 
 ### [Console Commands]()
 
