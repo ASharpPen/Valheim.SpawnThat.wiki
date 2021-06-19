@@ -7,22 +7,27 @@ Belongs to the file `spawn_that.cfg`
 ## Enable debug logging.
 # Setting type: Boolean
 # Default value: false
-DebugLoggingOn = true
+DebugLoggingOn = false
 
 ## Enables in-depth logging. Note, this might generate a LOT of log entries.
 # Setting type: Boolean
 # Default value: false
-TraceLoggingOn = true
+TraceLoggingOn = false
 
 ## Prints a set of pngs showing the area id's assigned by Spawn That to each biome 'area'. Each pixel's hex value corresponds to an area id, when converted into a decimal.
 # Setting type: Boolean
 # Default value: false
-PrintAreaMap = true
+PrintAreaMap = false
+
+## Prints a map of the biome of each zone.
+# Setting type: Boolean
+# Default value: false
+PrintBiomeMap = false
 
 ## Prints maps marking where each configured world spawn template can spawn. This will be done for every config entry.
 # Setting type: Boolean
 # Default value: false
-PrintFantasticBeastsAndWhereToKillThem = true
+PrintFantasticBeastsAndWhereToKillThem = false
 
 [General]
 
