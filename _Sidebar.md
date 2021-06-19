@@ -19,13 +19,12 @@
 ### [Console Commands](Console-Commands)
 
 ### [Mod-specific Configuration]()
-- [MobAILib](MobAILib Integration)
+- [MobAILib](MobAILib-Integration)
 	- [World Spawners](MobAILib-Integration#World-Spawner-Options)
 	- [Local Spawners](MobAILib-Integration#Local-Spawner-Options)
-- [Epic Loot](#epic-loot)
-	- [World Spawners]
-	- [Local Spawners]
-	- [Rarity](#rarity)
+- [Epic Loot](Epic-Loot)
+	- [World Spawners](Epic-Loot#World-Spawner-Options)
+	- [Rarity](Epic-Loot#Rarity-Values)
 - [Creature Level and Loot Control](#creature-level-and-loot-control)
 	- [World Spawners]
 	- [Local Spawners]	
