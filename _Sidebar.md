@@ -2,6 +2,7 @@
 - [Features](#features)
 - [How does it work?](#how-does-it-work)
 - [Client / Server](#client--server)
+- [FAQ](#faq)
 
 ### [Config Types](Config-Types)
 - [General](General-Config)
