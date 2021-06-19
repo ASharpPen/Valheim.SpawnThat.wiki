@@ -1,7 +1,7 @@
 ### [Intro]()
 - [Features](#features)
-- [Client / Server](#client--server)
 - [How does it work?](#how-does-it-work)
+- [Client / Server](#client--server)
 
 ### [Config Types]()
 - [General Config]()
