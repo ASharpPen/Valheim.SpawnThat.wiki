@@ -1,4 +1,4 @@
-World spawner templates are managed through the "spawn_that.world_spawners_advanced.cfg" file.
+World spawner templates are managed through the `spawn_that.world_spawners_advanced.cfg` file.
 There are currently 44 default templates, which can be overridden by setting a matching index (starting from 0).
 
 The [general config](General-Config) contains debugging options, which can be toggled to create a file containing all templates before the mod applies its changes, and after.
@@ -104,3 +104,14 @@ HuntPlayer = true
 | ConditionLocation | string | | Runestone_Boars, FireHole | Locations in which this template is enabled. Leave empty for all |
 | ConditionAreaSpawnChance | float | 100 | 1.5 | Chance for spawn to spawn at all in the area. The chance will be rolled once for the area. Range is 0 to 100. Eg. if a whole area of BlackForest rolls higher than the indicated chance, this spawn template will never be active in that forest. Another BlackForest will have another roll however, that may activate this template there. Chance is rolled based on world seed, area id and template index |
 | ConditionAreaIds | string | | 1, 123, 543 | Advanced feature. List of area id's in which the template is valid. Note: If ConditionAreaSpawnChance is not 100 or disabled, it will still roll area chance |
+
+## Supplemental
+
+Spawn That will load additional configurations from configs with names prefixed with `spawn_that.world_spawners.`
+
+This allows for adding your own custom templates to Spawn That, or simply separate your configs into more manageable pieces.
+Eg. `spawn_that.world_spawners.my_custom_configuration.cfg`
+
+The configurations loaded will be merged with the one loaded from the main files.
+
+Merging may override previously loaded spawner templates.
