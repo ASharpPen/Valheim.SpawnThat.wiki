@@ -60,7 +60,7 @@ RespawnTime = 60
 
 | Setting | Type | Default | Example | Description |
 | --- | --- | --- | --- | --- |
-| PrefabName | string | | Troll | Name of prefab to spawn |
+| PrefabName | string | | Troll | Name of prefab to spawn instead of existing |
 | Enabled | bool | true | false | Toggle this template on-off. This means the settings of this template will NOT be applied, it is not a way to disable existing mobs |
 | SpawnAtDay | bool | true | false | Enable spawning during day. |
 | SpawnAtNight | bool | true | false | Enable spawning during night. |
