@@ -16,7 +16,7 @@
 	- [Config Options](Local-Spawner-Configuration#Config-Options)
 	- [Supplemental Files](Local-Spawner-Configuration#supplemental-files)
 
-### [Console Commands]()
+### [Console Commands](Console-Commands)
 
 ### [Mod-specific Configuration]()
 - [MobAILib](#mobailib)
