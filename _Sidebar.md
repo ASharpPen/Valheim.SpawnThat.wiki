@@ -41,7 +41,3 @@
 - [Factions](field-options#factions)
 - [Status Effects](field-options#status-effects)
 - [Noise](field-options#noise)
-
-### [Changelog]()
-
-
