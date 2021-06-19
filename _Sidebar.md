@@ -28,7 +28,7 @@
 		- [Rarity](Epic-Loot-Integration#Rarity-Values)
 - [Creature Level and Loot Control](creature-level-and-loot-control-integration)
 	- [World Spawners](creature-level-and-loot-control-integration#world-spawner-options)
-	- [Local Spawners](creature-level-and-loot-control-integration#local-spawner-options
+	- [Local Spawners](creature-level-and-loot-control-integration#local-spawner-options)
 	- [Field Options](creature-level-and-loot-control-integration#field-options)
 		- [Boss Affixes](creature-level-and-loot-control-integration#boss-affixes)
 		- [Extra Effects](creature-level-and-loot-control-integration#extra-effects)
