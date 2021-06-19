@@ -22,9 +22,9 @@
 - [MobAILib](MobAILib-Integration)
 	- [World Spawners](MobAILib-Integration#World-Spawner-Options)
 	- [Local Spawners](MobAILib-Integration#Local-Spawner-Options)
-- [Epic Loot](Epic-Loot)
-	- [World Spawners](Epic-Loot#World-Spawner-Options)
-	- [Rarity](Epic-Loot#Rarity-Values)
+- [Epic Loot](Epic-Loot-Integration)
+	- [World Spawners](Epic-Loot-Integration#World-Spawner-Options)
+	- [Rarity](Epic-Loot-Integration#Rarity-Values)
 - [Creature Level and Loot Control](#creature-level-and-loot-control)
 	- [World Spawners]
 	- [Local Spawners]	
