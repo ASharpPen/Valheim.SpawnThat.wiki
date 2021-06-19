@@ -3,6 +3,55 @@ There are currently 44 default templates, which can be overridden by setting a m
 
 The [general config](General-Config) contains debugging options, which can be toggled to create a file containing all templates before the mod applies its changes, and after.
 
+## Example
+
+``` INI 
+[WorldSpawner.0]
+Name=deer
+Enabled=True
+Biomes=Meadows,BlackForest,
+PrefabName=Deer
+HuntPlayer=False
+MaxSpawned=4
+SpawnInterval=100
+SpawnChance=50
+LevelMin=1
+LevelMax=3
+LevelUpMinCenterDistance=0
+SpawnDistance=64
+SpawnRadiusMin=0
+SpawnRadiusMax=0
+RequiredGlobalKey=
+RequiredEnvironments=
+GroupSizeMin=1
+GroupSizeMax=3
+GroupRadius=5
+GroundOffset=0.5
+SpawnDuringDay=True
+SpawnDuringNight=True
+ConditionAltitudeMin=0
+ConditionAltitudeMax=1000
+ConditionTiltMin=0
+ConditionTiltMax=35
+SpawnInForest=True
+SpawnOutsideForest=False
+OceanDepthMin=0
+OceanDepthMax=0
+ConditionDistanceToCenterMin=0
+ConditionDistanceToCenterMax=0
+ConditionWorldAgeDaysMin=0
+ConditionWorldAgeDaysMax=0
+
+[WorldSpawner.123]
+PrefabName=Boar
+Name = Angry Boar
+TemplateId=Boar_123
+HuntPlayer = true
+
+```
+
+## Config Options 
+
 | Setting | Type | Default | Example | Description |
 | --- | --- | --- | --- | --- |
 | Name | string | My spawner | Murder Dwarf 9000 | Just a field for naming the configuration template |
