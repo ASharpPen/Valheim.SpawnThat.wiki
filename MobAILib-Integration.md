@@ -29,7 +29,7 @@ Mod-specific configs can be added to each local spawner as `[Location.PrefabName
 
 Example of a boar repairman spawning at boar runestones.
 
-```
+```INI
 [Runestone_Boars.Boar]
 Name = Repair Boar
 PrefabName = Boar
