@@ -1,0 +1,46 @@
+### [Intro]()
+- [Features]()
+- [Client / Server]()
+- [How does it work?]()
+
+### [Config Types]()
+- [General Config]()
+- [Simple]()
+- [World Spawners]()
+ - [Example]()
+ - [Details]()
+ - [Supplemental]()
+- [Local Spawners]()
+ - [Example 1]()
+ - [Example 2]()
+ - [Details]()
+ - [Supplemental]()
+
+### [Console Commands]()
+
+### [Mod-specific Configuration]()
+- [MobAILib](#mobailib)
+ - [World Spawners]
+ - [Local Spawners]
+- [Epic Loot](#epic-loot)
+ - [World Spawners]
+ - [Local Spawners]
+ - [Rarity](#rarity)
+- [Creature Level and Loot Control](#creature-level-and-loot-control)
+ - [World Spawners]
+ - [Local Spawners]
+ - [Boss Affixes](#boss-affixes)
+ - [Extra Effects](#extra-effects)
+ - [Infusions](#infusions)
+
+### [Field Options]()
+- [Biomes](#biomes)
+- [Global Keys](#global-keys)
+- [Environments](#environments)
+- [Factions](#factions)
+- [Status Effects](#status-effects)
+- [Noise](#noise)
+
+### [Changelog]()
+
+
