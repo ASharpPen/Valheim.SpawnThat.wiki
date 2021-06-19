@@ -34,13 +34,13 @@
 		- [Extra Effects](creature-level-and-loot-control-integration#extra-effects)
 		- [Infusions](creature-level-and-loot-control-integration#infusions)
 
-### [Field Options]()
-- [Biomes](#biomes)
-- [Global Keys](#global-keys)
-- [Environments](#environments)
-- [Factions](#factions)
-- [Status Effects](#status-effects)
-- [Noise](#noise)
+### [Field Options](field-options)
+- [Biomes](field-options#biomes)
+- [Global Keys](field-options#global-keys)
+- [Environments](field-options#environments)
+- [Factions](field-options#factions)
+- [Status Effects](field-options#status-effects)
+- [Noise](field-options#noise)
 
 ### [Changelog]()
 
