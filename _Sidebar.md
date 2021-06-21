@@ -47,4 +47,6 @@
 - [Status Effects](field-options#status-effects)
 - [Noise](field-options#noise)
 
-### [World Spawner Default Templates](world-spawner-default-templates)
+### Default Spawn Templates
+- [World Spawner](world-spawner-default-templates)
+- [Local Spawner Locations](local-spawner-default-location-templates)
