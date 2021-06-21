@@ -46,3 +46,5 @@
 - [Factions](field-options#factions)
 - [Status Effects](field-options#status-effects)
 - [Noise](field-options#noise)
+
+### [World Spawner Default Templates](world-spawner-default-templates)
