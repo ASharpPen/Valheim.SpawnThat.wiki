@@ -23,7 +23,7 @@
 - [Spawn chance by area](biome-areas#spawn-chance-by-area)
 - [Spawn area id's](biome-areas#spawn-area-ids)
 
-### [Mod-specific Configuration]()
+### Mod-specific Configuration
 - [MobAILib](MobAILib-Integration)
 	- [World Spawners](MobAILib-Integration#World-Spawner-Options)
 	- [Local Spawners](MobAILib-Integration#Local-Spawner-Options)
