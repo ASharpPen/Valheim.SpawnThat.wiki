@@ -1,3 +1,4 @@
+```INI
 [WorldSpawner.0]
 Name=deer
 Enabled=True
@@ -1449,4 +1450,4 @@ SpawnOutsideForest=True
 OceanDepthMin=0
 OceanDepthMax=0
 SetFaction=SeaMonsters
-
+```
