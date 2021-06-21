@@ -50,4 +50,4 @@
 ### Default Spawn Templates
 - [World Spawner](world-spawner-default-templates)
 - [Local Spawner Locations](local-spawner-default-location-templates)
-- [Local Spawner Dungeon Rooms(Local-Spawner-Default-Dungeon-Templates)
+- [Local Spawner Dungeon Rooms](Local-Spawner-Default-Dungeon-Templates)
