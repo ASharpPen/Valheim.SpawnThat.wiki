@@ -55,7 +55,7 @@ HuntPlayer = true
 | Setting | Type | Default | Example | Description |
 | --- | --- | --- | --- | --- |
 | Name | string | My spawner | Murder Dwarf 9000 | Just a field for naming the configuration template |
-| TemplateId | string | | Murder_Dwarf_9000 | Technical setting intended for cross-mod identification of mobs spawned by this template. Sets a custom identifier which will be assigned to the spawned mobs ZDO as 'ZDO.Set(\"spawn_template_id\", TemplateIdentifier)'
+| <a id="config-options-TemplateId"></a>TemplateId | string | | Murder_Dwarf_9000 | Technical setting intended for cross-mod identification of mobs spawned by this template. Sets a custom identifier which will be assigned to the spawned mobs ZDO as 'ZDO.Set(\"spawn_template_id\", TemplateIdentifier)'
 | PrefabName | string | Deer | Greydwarf | Prefab name of the entity to spawn |
 | Enabled | bool | true | false | Toggle this template on-off. This means the settings of this template will NOT be applied, it is not a way to disable existing mobs |
 | Biomes | string | | Meadows, BlackForest | Biomes in which entity can spawn. Leave empty to allow all |
