@@ -17,12 +17,6 @@
 	- [Config Options](Local-Spawner-Configuration#Config-Options)
 	- [Supplemental Files](Local-Spawner-Configuration#supplemental-files)
 
-### [Console Commands](Console-Commands)
-
-### [Biome Areas](Biome-Areas)
-- [Spawn chance by area](biome-areas#spawn-chance-by-area)
-- [Spawn area id's](biome-areas#spawn-area-ids)
-
 ### Mod-specific Configuration
 - [MobAILib](MobAILib-Integration)
 	- [World Spawners](MobAILib-Integration#World-Spawner-Options)
@@ -47,7 +41,12 @@
 - [Status Effects](field-options#status-effects)
 - [Noise](field-options#noise)
 
-### Default Spawn Templates
+### [Biome Areas](Biome-Areas)
+- [Spawn chance by area](biome-areas#spawn-chance-by-area)
+- [Spawn area id's](biome-areas#spawn-area-ids)
+
+### [Console Commands](Console-Commands)
+### Data
 - [Locations by Biome](data-locations)
 - [World Spawner](world-spawner-default-templates)
 - [Local Spawner Locations](local-spawner-default-location-templates)
