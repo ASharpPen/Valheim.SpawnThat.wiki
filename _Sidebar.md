@@ -4,6 +4,8 @@
 - [Client / Server](Home#client--server)
 - [FAQ](#faq)
 
+### [Console Commands](Console-Commands)
+
 ### [Config Types](Config-Types)
 - [General](General-Config)
 - [Simple](Simple-Configuration)
@@ -45,7 +47,6 @@
 - [Spawn chance by area](biome-areas#spawn-chance-by-area)
 - [Spawn area id's](biome-areas#spawn-area-ids)
 
-### [Console Commands](Console-Commands)
 ### Data
 - [Locations by Biome](data-locations)
 - [World Spawner](world-spawner-default-templates)
