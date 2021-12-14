@@ -48,6 +48,7 @@
 - [Noise](field-options#noise)
 
 ### Default Spawn Templates
+- [Locations by Biome](data-locations)
 - [World Spawner](world-spawner-default-templates)
 - [Local Spawner Locations](local-spawner-default-location-templates)
 - [Local Spawner Dungeon Rooms](Local-Spawner-Default-Dungeon-Templates)
