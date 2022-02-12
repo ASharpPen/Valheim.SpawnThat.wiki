@@ -1,3 +1,9 @@
+# Documentation Moved!
+
+Documentation for Spawn That is now going to presented and available at https://asharppen.github.io/Valheim.SpawnThat/
+
+## Old intro
+
 Welcome to the Valheim.SpawnThat wiki!
 
 Spawn That! is an advanced tool for configuring all world spawners.
