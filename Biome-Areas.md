@@ -1,3 +1,9 @@
+# Deprecated
+
+As of v1.0.0, this page is no longer updated. Documentation for Spawn That is available and updated at https://asharppen.github.io/Valheim.SpawnThat/
+
+----
+
 Introduced in v0.11.0, the world map is now scanned on world start and connected biomes grouped up.
 
 The world is separated into squares of 64x64 meters, and then each is checked for its biome to generate an internal map like this.
