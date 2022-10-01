@@ -1,3 +1,10 @@
+# Deprecated
+
+As of v1.0.0, this page is no longer updated. Documentation for Spawn That is available and updated at https://asharppen.github.io/Valheim.SpawnThat/
+
+----
+
+
 ```INI
 ## Biome: Meadows, Location: Runestone_Boars, Spawner: 0 
 [Runestone_Boars.Boar]
