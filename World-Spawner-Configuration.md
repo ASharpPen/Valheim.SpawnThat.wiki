@@ -1,3 +1,10 @@
+# Deprecated
+
+As of v1.0.0, this page is no longer updated. Documentation for Spawn That is available and updated at https://asharppen.github.io/Valheim.SpawnThat/
+
+----
+
+
 World spawner templates are managed through the `spawn_that.world_spawners_advanced.cfg` file.
 There are currently 44 default templates, which can be overridden by setting a matching index (starting from 0).
 
