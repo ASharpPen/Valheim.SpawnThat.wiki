@@ -1,3 +1,10 @@
+# Deprecated
+
+As of v1.0.0, this page is no longer updated. Documentation for Spawn That is available and updated at https://asharppen.github.io/Valheim.SpawnThat/
+
+----
+
+
 ## Biomes
 - Meadows
 - Swamp
