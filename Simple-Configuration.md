@@ -1,3 +1,10 @@
+# Deprecated
+
+As of v1.0.0, this page is no longer updated. Documentation for Spawn That is available and updated at https://asharppen.github.io/Valheim.SpawnThat/
+
+----
+
+
 All of this might be more complicated than what you need or want. Therefore, `spawn_that.simple.cfg` exists to provide simpler modifiers to world spawner mobs.
 These will simply scale the number of mobs up or down.
 
