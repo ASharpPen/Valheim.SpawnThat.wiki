@@ -1,3 +1,10 @@
+# Deprecated
+
+As of v1.0.0, this page is no longer updated. Documentation for Spawn That is available and updated at https://asharppen.github.io/Valheim.SpawnThat/
+
+----
+
+
 Local spawner templates are managed through the `spawn_that.local_spawners_advanced.cfg` file.
 
 Local spawners are known internally in the game as `CreatureSpawners`.
