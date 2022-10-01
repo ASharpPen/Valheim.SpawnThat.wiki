@@ -1,3 +1,10 @@
+# Deprecated
+
+As of v1.0.0, this page is no longer updated. Documentation for Spawn That is available and updated at https://asharppen.github.io/Valheim.SpawnThat/
+
+----
+
+
 Options for setting [MobAILib](https://www.nexusmods.com/valheim/mods/1188) ai's and configuration. See the mod page for more in-depth documentation of the options. By default, only the built-in AI's will be available, but should support any customly registered by other mods.
 
 Note, MobAI will most likely completely take over any AI related features, so don't expect things like SetTryDespawnOnAlert to work when assigning a custom ai.
